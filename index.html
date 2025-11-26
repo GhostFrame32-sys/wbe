@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield | Seguridad Ofensiva & Defensiva</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <canvas class="matrix-bg" id="matrix"></canvas>
+
+    <header>
+        <div class="logo">
+            <svg width="35" height="35" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="shieldGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#00ff88;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#00ccff;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                <path d="M50 5L15 20V50C15 75 30 90 50 100C70 90 85 75 85 50V20L50 5Z" stroke="url(#shieldGrad1)" stroke-width="4" fill="rgba(0,255,136,0.1)"/>
+                <path d="M50 25V45M50 45L35 60M50 45L65 60M35 60V75M65 60V75" stroke="#00ff88" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="50" cy="45" r="5" fill="#00ccff"/>
+                <circle cx="35" cy="60" r="3" fill="#00ff88"/>
+                <circle cx="65" cy="60" r="3" fill="#00ff88"/>
+            </svg>
+            CYBERSHIELD
+        </div>
+
+        <div class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#stats">Trayectoria</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="glitch-wrapper">
+                <h1 class="glitch" data-text="PROTECCIÓN DIGITAL">PROTECCIÓN DIGITAL</h1>
+            </div>
+            <p class="subtitle">Soluciones de ciberseguridad ofensiva y defensiva desde <span class="highlight">Apóstoles, Misiones</span>.</p>
+            <p style="margin-bottom: 30px; font-size: 14px; opacity: 0.8;">Ing. Ostachuk Mauricio</p>
+            <a href="#servicios" class="btn">Iniciar Análisis</a>
+        </div>
+    </section>
+
+    <section class="features" id="servicios">
+        <h2 class="section-title reveal">Arsenal de Defensa</h2>
+        
+        <div class="card reveal">
+            <i class="fas fa-network-wired"></i>
+            <h3>Seguridad de Redes</h3>
+            <p>Firewalls de última generación y segmentación lógica para blindar tu infraestructura contra accesos no autorizados.</p>
+        </div>
+        
+        <div class="card reveal">
+            <i class="fas fa-bug"></i>
+            <h3>Ethical Hacking</h3>
+            <p>Simulamos ataques reales (Pentesting) para encontrar las brechas antes que los criminales.</p>
+        </div>
+        
+        <div class="card reveal">
+            <i class="fas fa-lock"></i>
+            <h3>Criptografía</h3>
+            <p>Cifrado de extremo a extremo para bases de datos críticas y comunicaciones corporativas.</p>
+        </div>
+
+        <div class="card reveal">
+            <i class="fas fa-user-shield"></i>
+            <h3>SOC 24/7</h3>
+            <p>Monitoreo activo de amenazas y respuesta a incidentes en tiempo real desde nuestro centro de operaciones.</p>
+        </div>
+    </section>
+
+    <section class="stats-section" id="stats">
+        <div class="stats-container">
+            <div class="stat-box reveal">
+                <div class="stat-number" data-target="99">0</div>
+                <div class="stat-label">% UPTIME</div>
+            </div>
+            <div class="stat-box reveal">
+                <div class="stat-number" data-target="500">0</div>
+                <div class="stat-label">+ CLIENTES</div>
+            </div>
+            <div class="stat-box reveal">
+                <div class="stat-number" data-target="10000">0</div>
+                <div class="stat-label">AMENAZAS NEUTRALIZADAS</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section reveal" id="contacto">
+        <h2 class="section-title">Solicitar Auditoría</h2>
+        <p style="color: var(--gray)">¿Sospechas de una vulnerabilidad? Hablemos.</p>
+        
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Mensaje enviado al sistema de Ostachuk Mauricio.');">
+            <div class="input-group">
+                <input type="text" placeholder="Nombre / Empresa" required>
+            </div>
+            <div class="input-group">
+                <input type="email" placeholder="Correo Corporativo" required>
+            </div>
+            <div class="input-group">
+                <textarea rows="5" placeholder="Detalle su requerimiento de seguridad..." required></textarea>
+            </div>
+            <button type="submit" class="btn" style="width: 100%;">Enviar Datos Encriptados</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 CyberShield. Todos los derechos reservados.</p>
+        <p style="color: var(--primary); margin-top: 10px;">Ostachuk Mauricio | Apóstoles, Misiones, Argentina</p>
+        <div style="margin-top: 15px; font-size: 20px;">
+            <i class="fab fa-linkedin" style="margin: 0 10px; cursor: pointer;"></i>
+            <i class="fab fa-github" style="margin: 0 10px; cursor: pointer;"></i>
+            <i class="fas fa-envelope" style="margin: 0 10px; cursor: pointer;"></i>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
